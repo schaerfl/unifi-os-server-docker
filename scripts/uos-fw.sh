@@ -7,8 +7,8 @@ set -euo pipefail
 #
 # `firmware-latest` returns only the newest build per platform, so pinning an
 # exact version works only for as long as that version happens to be the latest.
-# When Ubiquiti published v5.1.37, every build pinned to v5.1.21 started failing
-# with "no firmware entry for platform=linux-x64 version=5.1.21" even though
+# When Ubiquiti published v5.1.37, every build pinned to v5.1.42 started failing
+# with "no firmware entry for platform=linux-x64 version=5.1.42" even though
 # nothing in this repo had changed.
 #
 # The unsuffixed `firmware` endpoint carries the full history (v4.3.6 through

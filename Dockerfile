@@ -18,7 +18,7 @@ FROM ${BASE_IMAGE}
 # Build variables. UOS_SERVER_VERSION is THE variable for the UniFi OS Server
 # binary version — pass it with --build-arg and keep it in sync with the base
 # image produced by scripts/extract-base.sh.
-ARG UOS_SERVER_VERSION=5.1.21
+ARG UOS_SERVER_VERSION=5.1.42
 ARG BUILD_DATE=""
 ARG VCS_REF=""
 ENV UOS_SERVER_VERSION=${UOS_SERVER_VERSION}

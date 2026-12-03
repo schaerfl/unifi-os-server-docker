@@ -162,7 +162,7 @@ echo "$UUID" > /data/uos_uuid
 #                      on `boardSysIds: bad array subscript`, and unifi-core then
 #                      crash-loops with `Unsupported console model: ""`.
 #
-#                      Up to 5.1.21 the model was instead derived from the first
+#                      Up to 5.1.42 the model was instead derived from the first
 #                      dot-separated field of /usr/lib/version, so that file
 #                      alone was enough. 5.1.37 changed the lookup to app_model
 #                      and broke every container that only wrote version. Write
