@@ -94,7 +94,7 @@ Ports below match `portmap.json` inside the official installer.
 |---|---|---|---|
 | `UOS_SYSTEM_IP` | **yes** | — | Hostname or IP of the host, used by UniFi devices for adoption |
 | `UOS_UUID` | no | auto-generated, persisted in `/unifi/uuid` | Pin a fixed machine UUID across host/volume moves |
-| `UOS_SERVER_VERSION` | build-time | `5.1.21` | UniFi OS Server version baked into the image (build arg) |
+| `UOS_SERVER_VERSION` | build-time | `5.1.42` | UniFi OS Server version baked into the image (build arg) |
 
 ## Building locally
 
@@ -115,13 +115,13 @@ make build              # extract + build both arches
 Without make:
 
 ```bash
-./scripts/extract-base.sh --arch amd64            # -> prints uosserver-base:5.1.21-amd64
-./scripts/extract-base.sh --arch arm64            # -> prints uosserver-base:5.1.21-arm64
+./scripts/extract-base.sh --arch amd64            # -> prints uosserver-base:5.1.42-amd64
+./scripts/extract-base.sh --arch arm64            # -> prints uosserver-base:5.1.42-arm64
 
 docker build \
-  --build-arg BASE_IMAGE=uosserver-base:5.1.21-amd64 \
-  --build-arg UOS_SERVER_VERSION=5.1.21 \
-  -t ghcr.io/schaerfl/unifi-os-server-docker:5.1.21-amd64 .
+  --build-arg BASE_IMAGE=uosserver-base:5.1.42-amd64 \
+  --build-arg UOS_SERVER_VERSION=5.1.42 \
+  -t ghcr.io/schaerfl/unifi-os-server-docker:5.1.42-amd64 .
 ```
 
 `--version latest` resolves the newest release from Ubiquiti's firmware API at
@@ -134,8 +134,8 @@ The carve step is pure file extraction and works on either host architecture
 | Tag | Meaning |
 |---|---|
 | `latest` | newest release, multi-arch manifest |
-| `<uos-version>` (e.g. `5.1.21`) | multi-arch manifest for that UniFi OS Server version |
-| `<uos-version>-<arch>` (e.g. `5.1.21-amd64`) | per-architecture image |
+| `<uos-version>` (e.g. `5.1.42`) | multi-arch manifest for that UniFi OS Server version |
+| `<uos-version>-<arch>` (e.g. `5.1.42-amd64`) | per-architecture image |
 | `<uos-version>-<git-sha>` | immutable build variant |
 
 ## Disclaimer

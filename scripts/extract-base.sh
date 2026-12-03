@@ -21,7 +21,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 source "$SCRIPT_DIR/uos-fw.sh"
 
 ARCH=""
-VERSION="${UOS_SERVER_VERSION:-5.1.21}"
+VERSION="${UOS_SERVER_VERSION:-5.1.42}"
 INSTALLER=""
 TAG=""
 CACHE_DIR=".cache/installers"

@@ -1,9 +1,9 @@
 # Convenience targets for building UniFi OS Server images locally.
 # Honours:
-#   UOS_SERVER_VERSION  - UniFi OS Server version (default 5.1.21, or "latest")
+#   UOS_SERVER_VERSION  - UniFi OS Server version (default 5.1.42, or "latest")
 #   IMAGE               - image name to tag (default ghcr.io/schaerfl/unifi-os-server-docker)
 
-UOS_SERVER_VERSION ?= 5.1.21
+UOS_SERVER_VERSION ?= 5.1.42
 IMAGE              ?= ghcr.io/schaerfl/unifi-os-server-docker
 
 export UOS_SERVER_VERSION
