@@ -6,6 +6,8 @@ official Ubiquiti installer.
 
 Published images: **`ghcr.io/schaerfl/unifi-os-server-docker`**
 
+Browse the [architecture graph](ARCHITECTURE.md) for components, dependencies and source links.
+
 ---
 
 ## Why the base image is not Alpine
